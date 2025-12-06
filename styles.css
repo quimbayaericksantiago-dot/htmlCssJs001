@@ -1,0 +1,87 @@
+/*rest bàsico*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*tipografia y colores base*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/*encabezado*/
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+}
+header h1 {
+    text-align: 10px;
+}
+
+/*navegación*/
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*secciones*/
+section {
+    padding: 20px;
+    margin: 20px;
+    background: white;
+    border-radius: 8px;
+    
+}
+
+/*Tablas*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+table, th, td {
+    border: 1px solid #777;
+}
+th{
+    background: #555;
+    color: white;
+}
+
+td {
+    padding: 8px;
+}
+
+/*formularios*/
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea, select, button {
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+button {
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
